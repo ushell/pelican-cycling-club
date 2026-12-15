@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05060a">
+  <title>金光乍现 · 鹈鹕骑士</title>
+  <meta name="description" content="一只骑着纯金单车的鹈鹕，用一记金光闪瞎全场钛合金狗眼。">
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <div id="app">
+    <canvas id="stage" aria-label="一只戴着星形金色墨镜的鹈鹕，骑着一辆纯金自行车，身后是一轮巨大的金色光环"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <div id="flash" aria-hidden="true">
+      <div class="flash-ray"></div>
+      <div class="flash-white"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="brand" aria-label="鹈鹕骑士俱乐部">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-text">
+          <strong>鹈鹕骑士</strong>
+          <small>PELICAN CYCLING CLUB</small>
+        </span>
+      </div>
+      <div class="status" id="status" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="statusText">金光蓄力中</span>
+      </div>
+    </header>
+
+    <main class="overlay">
+      <section class="hero" aria-labelledby="heroTitle">
+        <p class="hero-kicker">纯金单车 · 星形墨镜 · 不讲武德</p>
+        <h1 class="hero-title" id="heroTitle">金光<br>乍现</h1>
+        <p class="hero-sub">一只鹈鹕，一辆纯金单车，<br>一次闪瞎全场的降维打击。</p>
+        <p class="hero-note"><span aria-hidden="true">※</span>专治各种钛合金狗眼，请勿直视光源。</p>
+      </section>
+
+      <section class="console" aria-label="控制台">
+        <div class="console-actions">
+          <button id="flashBtn" type="button" class="btn-flash">
+            <span class="btn-star" aria-hidden="true">✦</span>
+            <span class="btn-label">再闪一次</span>
+            <span class="btn-key" aria-hidden="true">空格</span>
+          </button>
+          <p class="console-hint">拖动旋转视角 · 滚轮缩放 · 自动循环布闪</p>
+        </div>
+        <div class="counter" aria-live="polite">
+          <span class="counter-num" id="counter">00</span>
+          <span class="counter-label">双钛合金狗眼<br>已当场闪瞎</span>
+        </div>
+      </section>
+    </main>
+
+    <div class="loader" id="loader" role="status">
+      <span class="loader-text">正在给单车上金</span>
+    </div>
+
+    <noscript>
+      <div class="noscript">需要启用 JavaScript 才能目睹这场金光。</div>
+    </noscript>
+  </div>
+  <script>/*__JS__*/</script>
+</body>
+</html>
