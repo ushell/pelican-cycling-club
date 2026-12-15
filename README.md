@@ -100,16 +100,16 @@ npm run shot -- shots 1440 900 desktop   # 用本机 Chrome 无头截图（输�
 git init
 git add .
 git commit -m "feat: 金光乍现 · 鹈鹕骑士"
-git branch -M main
+git branch -M master
 git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git push -u origin main
+git push -u origin master
 ```
 
 开启在线试玩（GitHub Pages）：
 
 1. 打开仓库的 **Settings → Pages**；
 2. **Build and deployment** 选择 **Deploy from a branch**；
-3. 分支选 `main`、目录选 `/ (root)`，保存；
+3. 分支选 `master`、目录选 `/ (root)`，保存；
 4. 一两分钟后访问 `https://<你的用户名>.github.io/<仓库名>/`。
 
 `index.html` 已在根目录且完全自包含，不需要在 Pages 上配置构建步骤。之后每次改源码，记得先 `npm run build` 再提交。
